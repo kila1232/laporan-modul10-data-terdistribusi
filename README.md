@@ -6,9 +6,8 @@
 
 | Field | Isi |
 |-------|-----|
-| Nama | [isi nama] |
-| NIM | [isi NIM] |
-| Kelas | [isi kelas] |
+| Nama | Nasykhariyanda Pratama |
+| NIM | 205410181 |
 
 ---
 
